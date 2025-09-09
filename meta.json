@@ -1,0 +1,67 @@
+{
+  "title": "Jump Game IX",
+  "difficulty": "Medium",
+  "duration": "45-60 min",
+  "companies": [
+    "Meta",
+    "Google",
+    "Amazon",
+    "Microsoft",
+    "Apple"
+  ],
+  "topics": [
+    "Array",
+    "Graph Traversal",
+    "BFS",
+    "DFS", 
+    "Dynamic Programming",
+    "Simulation"
+  ],
+  "tags": [
+    "jump-game",
+    "graph-theory",
+    "breadth-first-search",
+    "reachability",
+    "maximum-value",
+    "array-traversal",
+    "conditional-jumps",
+    "optimization"
+  ],
+  "leetcode_number": 3660,
+  "category": "Algorithms",
+  "similar_problems": [
+    "Jump Game I",
+    "Jump Game II", 
+    "Jump Game III",
+    "Jump Game IV",
+    "Jump Game V",
+    "Jump Game VI",
+    "Jump Game VII",
+    "Jump Game VIII"
+  ],
+  "key_concepts": [
+    "Conditional jumping based on value comparison",
+    "Bidirectional movement with different rules",
+    "Graph reachability analysis",
+    "BFS for shortest path to maximum value",
+    "Cycle detection in directed graphs"
+  ],
+  "complexity": {
+    "time": "O(n³)",
+    "space": "O(n)",
+    "note": "Time complexity could be optimized to O(n²) with advanced memoization"
+  },
+  "constraints": {
+    "array_length": {
+      "min": 1,
+      "max": 100000
+    },
+    "element_value": {
+      "min": 1,
+      "max": 1000000000
+    }
+  },
+  "version": "1.0.0",
+  "created": "2024-12-09",
+  "last_updated": "2024-12-09"
+}
